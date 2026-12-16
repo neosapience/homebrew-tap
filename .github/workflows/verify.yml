@@ -27,6 +27,8 @@ jobs:
         run: |
           brew tap --custom-remote neosapience/tap "$GITHUB_WORKSPACE"
           test "$(git -C "$(brew --repo neosapience/tap)" rev-parse HEAD)" = "$(git rev-parse HEAD)"
+      - name: Trust formula on this runner
+        run: brew trust --formula neosapience/tap/cast
       - run: brew audit --strict neosapience/tap/cast
       - run: brew style neosapience/tap/cast
       - run: brew install --formula neosapience/tap/cast
