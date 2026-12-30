@@ -9,16 +9,16 @@ class Cast < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/neosapience/cast/releases/download/v1.1.0/cast_darwin_amd64.tar.gz"
-      sha256 "bb024662b20b7d5cc179deb5066d8408713461020ab471c98d9432554679dbc0"
+      url "https://github.com/neosapience/cast/releases/download/v1.1.1/cast_darwin_amd64.tar.gz"
+      sha256 "986ca75ba4145ee9888a4c6dca2a491e36f0046d24293e2febc67ebda365250b"
 
       define_method(:install) do
         bin.install "cast"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/neosapience/cast/releases/download/v1.1.0/cast_darwin_arm64.tar.gz"
-      sha256 "59d583974537cee1a51863d52d14f7faf75f15d154747ef3862d6a54a583a06c"
+      url "https://github.com/neosapience/cast/releases/download/v1.1.1/cast_darwin_arm64.tar.gz"
+      sha256 "911779bee0ce0afda267c02115940f06eb023af399e5cd1223f4af52bde87cc9"
 
       define_method(:install) do
         bin.install "cast"
@@ -28,15 +28,15 @@ class Cast < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/neosapience/cast/releases/download/v1.1.0/cast_linux_amd64.tar.gz"
-      sha256 "05215951fdaa733aae1c9ba71630c1807b456d7849106769f2be78aea279c392"
+      url "https://github.com/neosapience/cast/releases/download/v1.1.1/cast_linux_amd64.tar.gz"
+      sha256 "e50f4bb39dcc626f37736cd7996da15101007f3b07aa3e98f4294e78dd22282b"
       define_method(:install) do
         bin.install "cast"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/neosapience/cast/releases/download/v1.1.0/cast_linux_arm64.tar.gz"
-      sha256 "65637825edb4077b92115be5886668b43e83e02b1d5c081cc7921c025f36f59c"
+      url "https://github.com/neosapience/cast/releases/download/v1.1.1/cast_linux_arm64.tar.gz"
+      sha256 "da8afd2b7b0580e5d63542a9333718e8ddc01d96c94ada2218330ce3edc53cee"
       define_method(:install) do
         bin.install "cast"
       end
